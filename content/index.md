@@ -2,10 +2,13 @@
 publish: true
 title: Welcome!
 created: 2026-10-28T23:24:19.526Z
-modified: 2026-11-24T22:24:33.536Z
+modified: 2026-11-29T01:14:50.923Z
 ---
 
 Welcome to my blog! Here I'll be posting notes from building, breaking, and fixing my homelab along with other technical projects: video game console repair and restoration, tinkering, IoT, study, and more.
+
+- [GitHub](https://github.com/xandaworm)
+- [LinkedIn](https://www.linkedin.com/in/xandertipton/)
 
 ---
 
