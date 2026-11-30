@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-02T23:28:24.848Z
-modified: 2026-11-24T22:21:27.606Z
+modified: 2026-11-30T20:39:20.523Z
 tags:
   - homelab
   - rebuild
@@ -11,8 +11,11 @@ In light of the wave of new security vulnerabilities in the previous weeks, I be
 
 In the coming weeks I'll be sharing my knowledge (old and new) over topics like migration, virtualization, network segmentation with VLANs and subnets, VPNs, DNS, infrastructure-as-code, and personal digital security using tools such as OPNsense with Unbound, Proxmox, Wireguard, Docker, Traefik, and more.
 
+**I also want to note that currently I am rebuilding through a double NAT. This is not necessarily intentional and I would prefer to utilize a single OPNsense router for my entire home network. I am financially constrained and do not have the hardware to have a dedicated OPNsense machine with an access point for home devices. Therefore my OPNsense instance is hosted on my Proxmox node, behind my ISP router. When creating these guides, I have attempted to write them so they are applicable in both a double NAT and single NAT setting. When I do acquire the hardware to have a single NAT, I will write a guide on migrating to the single NAT.**
+
 # Parts
 
 1. [[Migrating to Proxmox]]
 2. [[OPNsense Firewall Deployment, Configuration, and Segmentation with Proxmox]]
 3. [[Debian VM Deployment with Proxmox]]
+4. [[OPNsense Firewall Rule Configuration]]

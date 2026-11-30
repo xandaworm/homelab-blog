@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-11T18:16:21.463Z
-modified: 2026-11-24T20:20:54.936Z
+modified: 2026-11-30T22:07:07.205Z
 tags:
   - rebuild
   - homelab
@@ -13,6 +13,8 @@ tags:
 
 This is the second part of my homelab "rebuild" project, [[Homelab Infrastructure Rebuild Overview]].
 In my homelab configuration, my services are behind a double NAT, meaning that there is another router in front of OPNsense. If using OPNsense as your router, some configurations may differ. Keep in mind that the network behind your router, is the WAN side in the context of OPNsense.
+
+Ultimately, I would prefer to not use a double NAT, but I am financially constrained and do not have a dedicated OPNsense machine, and therefore I must place it on my Proxmox server behind my ISP router.
 
 # Virtual Switch Creation in Proxmox
 
@@ -193,7 +195,7 @@ When prompted to set an initial password, leave it blank as we already set one w
 
 6. Click **Apply**
 
-In the context of a double NAT, while the Block RFC1918 Private Networks rule stops private addresses from being dropped, the default state of your WAN side is to deny all incoming traffic, you need to create a temporary firewall rule to allow incoming traffic from the device you are using to configure OPNsense.
+In the context of a double NAT, while the disabled Block RFC1918 Private Networks rule stops private addresses from being dropped, the default state of your WAN side is to deny all incoming traffic, you need to create a temporary firewall rule to allow incoming traffic from the device you are using to configure OPNsense.
 The reason this is temporary is that we are going to create a VLAN specifically for management, which will be accessible from a VPN or trusted devices on their own VLAN. Proxmox and OPNsense will only be manageable from those connections, as they will have their management interfaces moved to the management VLAN. We will also further segment our external services into its own VLAN and machine, a DMZ, and our internal services into its own VLAN and machine. These will also only be manageable from the VPN or trusted devices.
 To create the Firewall rule, you likely will need to disable firewall rules again. Refer to the above step to do that again. Once you can access the OPNsense management GUI:
 
