@@ -2,7 +2,7 @@
 publish: true
 title: Welcome!
 created: 2026-10-28T23:24:19.526Z
-modified: 2026-11-29T01:22:18.659Z
+modified: 2026-11-30T23:56:51.398Z
 ---
 
 Welcome to my blog! Here I'll be posting notes from building, breaking, and fixing my homelab along with other technical projects: video game console repair and restoration, tinkering, IoT, study, and more.
@@ -47,7 +47,7 @@ A list of tools I use or have used. # links are tag pages, which will provide a 
 
 #### Storage & Sync
 
-- [Synology DSM](https://www.synology.com/en-global/dsm) - Synology operating system used to manage NFS and SMB shares
+- [Synology DSM](https://www.synology.com/en-global/dsm) - Synology operating system used to manage NFS and SMB shares. I actually don't like this one that much, but I have a Synology NAS and it's best to use DSM with it.
 - [Syncthing](https://syncthing.net/) - Peer-to-peer file sync between my devices #syncthing
 
 #### Monitoring
@@ -83,6 +83,11 @@ A list of tools I use or have used. # links are tag pages, which will provide a 
 - [Plex](https://www.plex.tv/watch-free/) - Self-hosted streaming platform for movies and TV shows
 - [Calibre](https://calibre-ebook.com/) - eBook library management
 - [Calibre-web](https://github.com/janeczku/calibre-web) - Hosted solution for the use of Calibre over the web, I primarily use it for the OPDS feature
+
+#### Remote Administration
+
+- [PuTTY](https://putty.org/index.html) - SSH client for management of my network devices and servers
+- [WinSCP](https://winscp.net/eng/download.php) - SFTP/SCP client for easy transfer of files to and from my servers
 
 #### Resources
 
