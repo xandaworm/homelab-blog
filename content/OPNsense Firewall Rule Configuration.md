@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-23T23:35:34.795Z
-modified: 2026-11-30T23:46:08.776Z
+modified: 2026-11-30T23:48:26.998Z
 tags:
   - homelab
   - rebuild
@@ -76,8 +76,9 @@ I want to allow machines on my TRUSTED VLAN to be able to SSH into a machine on 
 | Destination        | INTERNAL network        | The destination is any device on the INTERNAL network. If you want a specific device or want to further specify the subnet, use Single host or Network, and specify from there.                           |
 | Destination Port   | SSH (22)                | OPNsense has defaults for common ports, so you can select the SSH port. If you are not using a common port, you can select single port or range and specify the port or range of ports to use.            |
 | Log                | Yes                     | Optional and will use storage, but I would use it at least for deployment of this rule in case you need to troubleshoot                                                                                   |
-5\. Click **Save**
-6\. Click **Apply**
+
+5. Click **Save**
+6. Click **Apply**
 
 With this, you should hopefully now understand how to create your own firewall rules.
 
@@ -110,8 +111,9 @@ To create a port forward rule, using Plex as the example:
 | Redirect Target Port | 32400                                     | If your Plex is using the default 32400 port, use this. Otherwise, specify the port you chose in setup if using a custom port, OPNsense will send it here                                                                                                                                                             |
 | Log                  | Yes                                       | Optional and will use storage, but I would use it at least for deployment of this rule in case you need to troubleshoot                                                                                                                                                                                               |
 | Firewall Rule        | Register rule                             | Register rule tells OPNsense to create a firewall rule for this traffic, which will show up in your firewall rules table. Optionally you can use Manual to create the firewall rule yourself. You can also use Pass, which will bypass the firewall and the NAT rule will allow it. I would recommend to not use Pass |
-5\. Click **Save**
-6\. Click **Apply**
+
+5. Click **Save**
+6. Click **Apply**
 
 # Closing Notes
 
