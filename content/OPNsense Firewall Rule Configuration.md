@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-11-23T23:35:34.795Z
-modified: 2026-11-30T23:48:26.998Z
+modified: 2026-11-30T23:50:32.612Z
 tags:
   - homelab
   - rebuild
@@ -37,7 +37,9 @@ Firewall rules universally share these properties: Interface, Action, Direction,
 | Stateful Firewall                                                                                                                                                                                                          | Stateless Firewall                           |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
 | Keeps a state table and only inspects the first packet against a firewall rule. The state table maintains a record of a connection between two devices and allows subsequent traffic between the two devices automatically | Inspects traffic on a packet-by-packet basis |
+
 Most firewalls are stateful, including OPNsense. This is because they are more secure, as stateless firewalls can be bypassed with traffic spoofing from other devices as there is no state table to record connection. Stateless firewalls have to leave return ports open, so packets that are made to look like replies can get through. Additionally, stateful firewalls are easier to configure as they typically only need one rule for a connection, while stateless may require multiple for inbound and outbound traffic flows as two devices communicate.
+
 Stateful firewalls do however require more computing power due to a maintained state table. Therefore, stateless firewalls are used in high-traffic flows as front layer to a stateful firewall to get rid of obviously unwanted traffic as to not waste computing power. The rest of the traffic is handed to the stateful firewall.
 
 **Best Practice**
@@ -46,7 +48,7 @@ Stateful firewalls do however require more computing power due to a maintained s
 - Write inbound rules as often as possible; Write rules only for the side that starts the connection
 - Block everything by default, and write allow rules only for what is needed. (**OPNsense blocks by default**)
 - Create a diagram of your allowed traffic flows to help visualize what is allowed through, and look for holes
-- Block any connection to the firewall's management interface
+- Block any connection to the firewall's management interface that is unnecessary. Ideally have one trusted area or device where the management interface is accessible
 
 # Creating a Firewall for SSH (EXAMPLE)
 
